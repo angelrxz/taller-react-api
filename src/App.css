@@ -223,3 +223,73 @@
 .sidebar-stack .sidebar {
   width: 100%;
 }
+
+/* Estadisticas */
+.stats {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.stats__item {
+  background-color: #181b21;
+  border: 1px solid #2a2e37;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+}
+
+.stats__value {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.stats__label {
+  font-size: 0.7rem;
+  color: #9aa1ac;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* Responsivo: tablet */
+@media (max-width: 900px) {
+  .app-body {
+    flex-direction: column;
+  }
+
+  .sidebar-stack {
+    width: 100%;
+    flex-direction: row;
+  }
+
+  .sidebar-stack .sidebar {
+    flex: 1;
+  }
+}
+
+/* Responsivo: movil */
+@media (max-width: 520px) {
+  .app-header {
+    padding: 1rem;
+  }
+
+  .app-body {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .sidebar-stack {
+    flex-direction: column;
+  }
+
+  .stats {
+    flex-wrap: wrap;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  }
+}

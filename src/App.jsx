@@ -8,6 +8,7 @@ import FavoritesPanel from './components/FavoritesPanel.jsx'
 import BlockedPanel from './components/BlockedPanel.jsx'
 import LoadingSpinner from './components/LoadingSpinner.jsx'
 import ErrorMessage from './components/ErrorMessage.jsx'
+import Stats from './components/Stats.jsx'
 
 const API_URL = 'https://rickandmortyapi.com/api/character'
 
@@ -57,6 +58,7 @@ function App() {
 
       <div className="app-body">
         <main className="app-main">
+          <Stats total={characters.length} favoritesCount={favorites.length} blockedCount={blocked.length} />
           <SearchBar value={searchTerm} onChange={setSearchTerm} />
 
           {loading && <LoadingSpinner />}
