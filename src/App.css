@@ -1,0 +1,31 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-header {
+  padding: 1.5rem;
+  text-align: center;
+  background-color: #181b21;
+  border-bottom: 1px solid #2a2e37;
+}
+
+.subtitle {
+  margin: 0.25rem 0 0;
+  color: #9aa1ac;
+  font-size: 0.95rem;
+}
+
+.app-main {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.app-footer {
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #9aa1ac;
+  border-top: 1px solid #2a2e37;
+}
