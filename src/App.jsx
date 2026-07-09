@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import './App.css'
 import { useFetch } from './hooks/useFetch.js'
+import { useLocalStorage } from './hooks/useLocalStorage.js'
 import SearchBar from './components/SearchBar.jsx'
 import CharacterList from './components/CharacterList.jsx'
 import FavoritesPanel from './components/FavoritesPanel.jsx'
@@ -13,8 +14,8 @@ const API_URL = 'https://rickandmortyapi.com/api/character'
 function App() {
   const { data: characters, loading, error } = useFetch(API_URL, 3)
   const [searchTerm, setSearchTerm] = useState('')
-  const [favorites, setFavorites] = useState([])
-  const [blocked, setBlocked] = useState([])
+  const [favorites, setFavorites] = useLocalStorage('rm-favorites', [])
+  const [blocked, setBlocked] = useLocalStorage('rm-blocked', [])
 
   function handleToggleFavorite(id) {
     setFavorites((prev) => (prev.includes(id) ? prev.filter((favId) => favId !== id) : [...prev, id]))
