@@ -166,8 +166,6 @@
 }
 
 .sidebar {
-  width: 260px;
-  flex-shrink: 0;
   background-color: #181b21;
   border: 1px solid #2a2e37;
   border-radius: 10px;
@@ -212,4 +210,16 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.sidebar-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.sidebar-stack .sidebar {
+  width: 100%;
 }
