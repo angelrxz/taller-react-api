@@ -130,3 +130,23 @@
   color: #9aa1ac;
   padding: 2rem 0;
 }
+
+/* Barra de busqueda */
+.search-bar {
+  margin-bottom: 1.25rem;
+}
+
+.search-bar__input {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #2a2e37;
+  background-color: #181b21;
+  color: #eef0f3;
+  font-size: 0.95rem;
+}
+
+.search-bar__input:focus {
+  outline: 2px solid #3d5afe;
+}
